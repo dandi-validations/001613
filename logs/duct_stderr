@@ -1,0 +1,30 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:26:53,957 [    INFO] Validating 9 files
+2026-12-13 03:26:54,244 [    INFO] [1/9] stimuli/movies/Monkey5.avi: OK
+2026-12-13 03:26:54,325 [    INFO] [2/9] stimuli/movies/Despicable_Me_English.avi: OK
+2026-12-13 03:26:54,400 [    INFO] [3/9] stimuli/movies/Despicable_Me_Hungarian.mp4: OK
+2026-12-13 03:26:54,475 [    INFO] [4/9] stimuli/movies/Inscapes_02.mp4: OK
+2026-12-13 03:26:54,564 [    INFO] [5/9] stimuli/movies/PartySaurusRex.mov: OK
+2026-12-13 03:26:54,653 [    INFO] [6/9] stimuli/movies/Despicable_Me_English.mp4: OK
+2026-12-13 03:26:54,744 [    INFO] [7/9] stimuli/movies/Monkey1.avi: OK
+2026-12-13 03:26:54,834 [    INFO] [8/9] stimuli/movies/The_Present.mp4: OK
+2026-12-13 03:26:54,925 [    INFO] [9/9] stimuli/movies/Monkey2.avi: OK
+2026-12-13 03:26:54,927 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 9
+By severity:
+  INFO: 9
+By validator:
+  dandi: 9
+By standard:
+  DANDI-LAYOUT: 9
+2026-12-13 03:26:54,927 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.26.51Z-4092.log
+2026-12-13 03:26:55,721 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.26.55Z-4690.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
